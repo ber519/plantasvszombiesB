@@ -35,6 +35,9 @@ MonoBehaviour:
     - enemyPrefab: {fileID: 6689808769562859545, guid: a335d998a43435344b7cef46b9bf78af, type: 3}
       spawnTime: 50
       laneIndex: 3
+    - enemyPrefab: {fileID: 8216631930439228593, guid: e49b033610f747c458fb51ee50958965, type: 3}
+      spawnTime: 15
+      laneIndex: 3
     cardLevels:
     - {fileID: 4895596932577264935, guid: b09aeeb48b57c934e96f3c14d9622687, type: 3}
     - {fileID: 5326860071833668289, guid: 582aeae17881396498a173764fb680a9, type: 3}
