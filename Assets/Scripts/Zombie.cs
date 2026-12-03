@@ -12,6 +12,10 @@ public class Zombie : Character
    public event Action<Zombie> RegisterEnemy;
    private bool hasWon;
    private bool canAttack;
+   protected void RegisterEnemyZombie(Zombie enemy)
+   {
+    RegisterEnemy?.Invoke(enemy);
+   }
    protected override void Awake()
    {
     base.Awake();
@@ -60,7 +64,7 @@ public class Zombie : Character
         detectTarget.OnTargetDetected -= OnTargetDetected;
     }
    }
-   protected private void Update()
+   protected virtual void Update()
    {
     if (health.IsDead || hasWon) return;
     if (currentTarget == null)
