@@ -107,6 +107,7 @@ MonoBehaviour:
   onTakeDamage:
     m_PersistentCalls:
       m_Calls: []
+  lossHealthEvents: []
 --- !u!114 &7504433513863289892
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -135,7 +136,7 @@ MonoBehaviour:
   characterAnimator: {fileID: 6747473503246325281}
   initialRotationY: 90
   blinkDuration: 3
-  price: 9
+  price: 1
   bonkData: {fileID: 11400000, guid: 1df86e216bb00184c8a54f556d4af90b, type: 2}
 --- !u!1001 &2534071136970981579
 PrefabInstance:

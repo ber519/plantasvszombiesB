@@ -89,6 +89,7 @@ MonoBehaviour:
   onTakeDamage:
     m_PersistentCalls:
       m_Calls: []
+  lossHealthEvents: []
 --- !u!114 &2754922315835477193
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -104,7 +105,7 @@ MonoBehaviour:
   characterAnimator: {fileID: 8297465231561927520}
   initialRotationY: 0
   blinkDuration: 3
-  price: 10
+  price: 1
   maxHealth: 250
 --- !u!114 &1075790541718231286
 MonoBehaviour:

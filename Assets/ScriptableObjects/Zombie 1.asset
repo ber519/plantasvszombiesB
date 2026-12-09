@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZombieData
   maxHealth: 175
   moveSpeed: 0.5
-  damage: 75
+  damage: 50
   attackRange: 1
   attackCooldown: 1
   hitTime: 1
