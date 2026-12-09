@@ -12,15 +12,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 80193cacef789ad40bea6fe088af8591, type: 3}
   m_Name: BogieZombie
   m_EditorClassIdentifier: Assembly-CSharp::ZombieData
-  maxHealth: 300
-  moveSpeed: 0.6
-  damage: 100
+  maxHealth: 190
+  moveSpeed: 0.7
+  damage: 65
   attackRange: 1
-  attackCooldown: 1
+  attackCooldown: 2
   hitTime: 1
   attackParticles: {fileID: 8976335837816429610, guid: aaee2e9386d233845810f2ee32b5d696, type: 3}
   deathParticles: {fileID: 3925394020061845610, guid: 2694f3accbe330547ad69bec2b290cd3, type: 3}
-  deathSound: Dance_death
+  deathSound: Boggie_death
   appearSound: Dance_appear
-  attackSound: Dance_attack
+  attackSound: Boggie_attack
   hitSound: Dance_hit

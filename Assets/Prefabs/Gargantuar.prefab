@@ -94,7 +94,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   lossHealthEvents:
-  - healthPercentage: 0
+  - healthPercentage: 0.5
     onHealthLost:
       m_PersistentCalls:
         m_Calls:
@@ -139,7 +139,7 @@ MonoBehaviour:
   characterAnimator: {fileID: 7293778142532312163}
   initialRotationY: 270
   blinkDuration: 3
-  zombieData: {fileID: 11400000, guid: fc4e42da8d006574ca1be3740eb07b15, type: 2}
+  zombieData: {fileID: 11400000, guid: 660d814fa0b94d8498ab4b12bc56fa8c, type: 2}
   prefabZombie: {fileID: 4050037858655782598, guid: ec645f31cebc30d40a901a005d4f81c1, type: 3}
   targetZone: {fileID: 5116120606686412627}
   throwTime: 1

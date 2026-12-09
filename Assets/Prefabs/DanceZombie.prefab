@@ -135,7 +135,7 @@ MonoBehaviour:
   rayHeightOffset: 0.5
   targetLayer:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 128
 --- !u!65 &6632494282907447404
 BoxCollider:
   m_ObjectHideFlags: 0

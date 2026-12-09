@@ -132,7 +132,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2d577b44db3c6984ca1e1775ae9fdc98, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DetectTarget
-  targetTag: 
+  targetTag: Plant
   rayHeightOffset: 0.5
   targetLayer:
     serializedVersion: 2
