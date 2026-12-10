@@ -54,7 +54,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1.47, y: 5.93, z: 4.83}
+  m_Size: {x: 1.47, y: 5.93, z: 2.54}
   m_Center: {x: 0, y: 3.18, z: 0}
 --- !u!54 &5173414913437847165
 Rigidbody:
@@ -106,6 +106,18 @@ PrefabInstance:
     m_TransformParent: {fileID: 8362852216246390663}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: f4197ea9d6cdad74e97e4eba80bc986b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: f4197ea9d6cdad74e97e4eba80bc986b, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: f4197ea9d6cdad74e97e4eba80bc986b, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: f4197ea9d6cdad74e97e4eba80bc986b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
       objectReference: {fileID: 0}
@@ -144,6 +156,10 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: f4197ea9d6cdad74e97e4eba80bc986b, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: f4197ea9d6cdad74e97e4eba80bc986b, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: f4197ea9d6cdad74e97e4eba80bc986b, type: 3}
       propertyPath: m_Name

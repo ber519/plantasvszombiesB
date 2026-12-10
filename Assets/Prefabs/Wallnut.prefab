@@ -105,7 +105,7 @@ MonoBehaviour:
   characterAnimator: {fileID: 8297465231561927520}
   initialRotationY: 0
   blinkDuration: 3
-  price: 1
+  price: 6
   maxHealth: 250
 --- !u!114 &1075790541718231286
 MonoBehaviour:
