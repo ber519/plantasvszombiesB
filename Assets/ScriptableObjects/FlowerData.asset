@@ -15,7 +15,7 @@ MonoBehaviour:
   appearSound: Sunflower_appear
   attackSound: Sunflower_attack
   deathSound: Sunflower_death
-  maxHealth: 100
+  maxHealth: 125
   sunPrefab: {fileID: 5156261479863965976, guid: de2fcc78b7f055d43bee9f70216586fd, type: 3}
   sunOffsetY: 1
   sunInterval: 5

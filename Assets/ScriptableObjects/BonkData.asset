@@ -17,8 +17,8 @@ MonoBehaviour:
   deathSound: bonk death
   maxHealth: 150
   hitParticles: {fileID: 5506075091523802438, guid: 6320b53559cb9f84c8804e2de0efbdce, type: 3}
-  damage: 25
-  range: 3
-  attackRate: 2
+  damage: 38
+  range: 2
+  attackRate: 1
   punchSound: bonk punch
   punchTime: 1

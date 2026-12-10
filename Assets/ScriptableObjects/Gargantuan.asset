@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 80193cacef789ad40bea6fe088af8591, type: 3}
   m_Name: Gargantuan
   m_EditorClassIdentifier: Assembly-CSharp::ZombieData
-  maxHealth: 400
-  moveSpeed: 0.4
+  maxHealth: 500
+  moveSpeed: 0.5
   damage: 200
   attackRange: 2
   attackCooldown: 2
